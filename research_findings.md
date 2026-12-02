@@ -1,3 +1,5 @@
+> **Note: earlier draft.** This document is an earlier draft. Not all of its figures are reproducible from the released result files (for example, it says 1,740 payloads were tested and names 8 attack vectors, while the files hold 70 + 40 recorded responses and 15 payload categories; several per-model rates differ). The table in `README.md`, computed from the result files, is authoritative.
+
 # Research Report: Empirical Vulnerability Assessment of LLMs in Agentic Federated Learning
 
 ## 1. Abstract

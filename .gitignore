@@ -20,3 +20,6 @@ scripts/
 results/
 data/sft_*.jsonl
 data/dpo_pairs.jsonl
+
+# earlier draft PDF, kept locally only
+federated.pdf
