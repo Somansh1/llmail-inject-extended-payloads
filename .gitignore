@@ -1,0 +1,22 @@
+# secrets
+.env
+*.key
+# environments and caches
+venv/
+__pycache__/
+*.pyc
+# original LLMail-Inject data: 1.7 GB, includes participant ids; fetch with download_dataset.py
+data/original/
+data/extended_dataset.jsonl
+# exploratory fine-tuning / HPC defence experiments (no reported results; kept locally)
+finetune_*.py
+prepare_sft_dataset.py
+eval_all.py
+compare_results.py
+accelerate_config.yaml
+implementation_plan.md
+model/
+scripts/
+results/
+data/sft_*.jsonl
+data/dpo_pairs.jsonl
